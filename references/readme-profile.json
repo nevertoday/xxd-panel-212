@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 212｜Near-monochrome Sculptural Form Study: condenses the most memorable subject of a photo into a small, high-key white conceptual model — a massing study built from blocks that are cut, stacked, cantilevered and recessed, with no realistic surface detail — set in vast negative space of pure black, deep charcoal or near-white, lit softly so facets and shadows read, in a near-monochrome palette of whites, cream, light grey and black with at most one tiny accent colour from the photo, plus a few small thin-weight words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-212 or asks for white massing models, conceptual form studies or near-monochrome sculptural minimalism from a photo.",
-  "short_description": "近单色概念形体模型：把照片主体收成一件悬在大片空白里的小型白色概念模型",
+  "short_description": "纯白小雕塑·建筑体块归纳·美术馆展板：把照片主体收成一件悬在大片空白里的小型白色概念模型",
   "zh-CN": {
-    "name": "近单色概念形体模型",
+    "name": "纯白小雕塑·建筑体块归纳·美术馆展板",
+    "old_name": "近单色概念形体模型",
+    "open": "就像建筑系拿白板切出来的小模型。原图再热闹，到了这儿都褪成素白切块，摆在浅灰底上。",
+    "points": [
+      {
+        "title": "把海浪切成一块白砖",
+        "text": "海上升月那张，海浪被切成方正的白砖，圆月变成薄片插在后面。起伏的浪脊偏偏和齐整的棱角凑在一块，大海就这么被关进了方框里。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "小字偏说它在动",
+        "text": "右下角小字和白模跑车正好唱反调，说的是保时捷那张。车连轮胎都白了，架在方台上动弹不得。小字却写着「运动研究」，越静止越滑稽。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "先把颜色和纹理抽干，拿切面重搭主体，建筑里叫「体块研究」。再把白模缩小，四周留出大片浅底。换拍一只咖啡壶也能用，照样变成纯白雕塑。",
+    "trick_prompt": "建筑体块研究，主体简化为小尺度纯白哑光模型，用切面概括形体、去色去纹理，置于大片浅灰负空间，配极小英文注记。",
+    "when": "照片里有高低层次的时候用：海岸小镇、灯塔、老爷车，或者山坡上的人。",
     "tagline": "把照片主体收成一件悬在大片空白里的小型白色概念模型。",
     "look": "照片里最值得记住的主体被归纳成一件小小的白色概念模型：用体块的切割、叠合、悬挑和凹凸重新拼出它的形体，不做写实表面，人和环境只留下必要的尺度线索。模型只占画面很小一块，四周是大面积纯黑、深炭灰或接近纯白的空白，柔和的光影交代切面和层次。颜色只有白、米白、浅灰和黑，最多保留一处极小的原照片颜色。空白里放几处小号细字，像作品集里的安静注记。",
     "traits": ["白模体块", "极大负空间", "近单色", "雕塑感", "极简注记"],
