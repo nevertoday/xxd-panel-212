@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 212｜Near-monochrome Sculptural Form Study
+# XXD Panel 212｜Pure White Sculpture · Massing Study · Gallery Panel
 
 **Turns the subject of a photo into a small white conceptual model floating in a vast empty field.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's like a small model cut from a sheet of white card in an architecture studio. However busy the original photo is, here it all fades into plain white shapes set against a light grey ground.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Cut the waves into a white block"><br><strong>Cut the waves into a white block</strong><br>In the image with the moon rising over the sea, the waves are cut into one neat white block, and the full moon becomes a thin disc set behind it. The rolling crests sit oddly well with the tidy edges, and just like that, the sea is boxed in.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Tiny type says it&#x27;s moving"><br><strong>Tiny type says it's moving</strong><br>In the sports car image, the tiny type in the lower right and the white model car pull in opposite directions. Even the tyres are white, and the car is stuck on a rectangular plinth. The tiny type says “A STUDY IN MOTION”; the stiller the car looks, the funnier it gets.</td>
+  </tr>
+</table>
+
+**Steal this trick:** First strip away the colour and texture, then rebuild the subject from faceted planes. In architecture, this is called a “massing study”. Make the white model smaller and leave a broad field of pale background around it. The same idea works for a coffee pot: it still becomes a pure white sculpture.
+
+Copy this line:
+
+> Architectural massing study, subject simplified as a small-scale pure white matte model, form defined with cut planes, colour and texture removed, set in broad light grey negative space, with tiny English annotations.
+
+**When to use it:** Use this when a photo has layers of height and depth: a coastal town, a lighthouse, a classic car, or a person on a hillside.
+
+**Formerly:** Near-monochrome Sculptural Form Study<br>**Keywords:** White massing model · Vast negative space · Near-monochrome · Sculptural volume · Minimal notes
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 212 prompt.
 
-- **What it looks like:** The subject you would remember from the photo is condensed into a small white study model: its shape is rebuilt from blocks that are cut, stacked, cantilevered and recessed, with no realistic surfaces and only the scale cues it needs. The model fills a small part of the frame, surrounded by large areas of pure black, deep charcoal or near-white, with soft light picking out its facets and shadows. Colour is limited to whites, cream, pale grey and black, with at most one tiny touch of a colour from the photo. A few small, thin words sit in the empty space like quiet notes in a portfolio.
-- **Keywords:** White massing model · Vast negative space · Near-monochrome · Sculptural volume · Minimal notes
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

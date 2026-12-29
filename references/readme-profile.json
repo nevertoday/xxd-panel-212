@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 212｜Near-monochrome Sculptural Form Study: condenses the most memorable subject of a photo into a small, high-key white conceptual model — a massing study built from blocks that are cut, stacked, cantilevered and recessed, with no realistic surface detail — set in vast negative space of pure black, deep charcoal or near-white, lit softly so facets and shadows read, in a near-monochrome palette of whites, cream, light grey and black with at most one tiny accent colour from the photo, plus a few small thin-weight words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-212 or asks for white massing models, conceptual form studies or near-monochrome sculptural minimalism from a photo.",
+  "skill_description": "XXD Panel 212｜Pure White Sculpture · Massing Study · Gallery Panel: condenses the most memorable subject of a photo into a small, high-key white conceptual model — a massing study built from blocks that are cut, stacked, cantilevered and recessed, with no realistic surface detail — set in vast negative space of pure black, deep charcoal or near-white, lit softly so facets and shadows read, in a near-monochrome palette of whites, cream, light grey and black with at most one tiny accent colour from the photo, plus a few small thin-weight words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-212 or asks for white massing models, conceptual form studies or near-monochrome sculptural minimalism from a photo. Formerly Near-monochrome Sculptural Form Study.",
   "short_description": "纯白小雕塑·建筑体块归纳·美术馆展板：把照片主体收成一件悬在大片空白里的小型白色概念模型",
   "zh-CN": {
     "name": "纯白小雕塑·建筑体块归纳·美术馆展板",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Near-monochrome Sculptural Form Study",
+    "name": "Pure White Sculpture · Massing Study · Gallery Panel",
+    "old_name": "Near-monochrome Sculptural Form Study",
+    "open": "It's like a small model cut from a sheet of white card in an architecture studio. However busy the original photo is, here it all fades into plain white shapes set against a light grey ground.",
+    "points": [
+      {
+        "title": "Cut the waves into a white block",
+        "text": "In the image with the moon rising over the sea, the waves are cut into one neat white block, and the full moon becomes a thin disc set behind it. The rolling crests sit oddly well with the tidy edges, and just like that, the sea is boxed in.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Tiny type says it's moving",
+        "text": "In the sports car image, the tiny type in the lower right and the white model car pull in opposite directions. Even the tyres are white, and the car is stuck on a rectangular plinth. The tiny type says “A STUDY IN MOTION”; the stiller the car looks, the funnier it gets.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "First strip away the colour and texture, then rebuild the subject from faceted planes. In architecture, this is called a “massing study”. Make the white model smaller and leave a broad field of pale background around it. The same idea works for a coffee pot: it still becomes a pure white sculpture.",
+    "trick_prompt": "Architectural massing study, subject simplified as a small-scale pure white matte model, form defined with cut planes, colour and texture removed, set in broad light grey negative space, with tiny English annotations.",
+    "when": "Use this when a photo has layers of height and depth: a coastal town, a lighthouse, a classic car, or a person on a hillside.",
     "tagline": "Turns the subject of a photo into a small white conceptual model floating in a vast empty field.",
     "look": "The subject you would remember from the photo is condensed into a small white study model: its shape is rebuilt from blocks that are cut, stacked, cantilevered and recessed, with no realistic surfaces and only the scale cues it needs. The model fills a small part of the frame, surrounded by large areas of pure black, deep charcoal or near-white, with soft light picking out its facets and shadows. Colour is limited to whites, cream, pale grey and black, with at most one tiny touch of a colour from the photo. A few small, thin words sit in the empty space like quiet notes in a portfolio.",
     "traits": ["White massing model", "Vast negative space", "Near-monochrome", "Sculptural volume", "Minimal notes"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "近単色の彫刻的形態研究",
-    "tagline": "写真の主役を、広い余白に浮かぶ小さな白い概念模型にします。",
+    "name": "純白の小彫刻・建築ボリュームスタディ・美術館の展示パネル",
+    "old_name": "近単色の彫刻的形態研究",
+    "open": "建築学科で白い板を切って作った、小さな模型みたいです。元の写真がどれだけにぎやかでも、ここでは色が抜けて白い塊に切り分けられ、薄いグレーの上に置かれています。",
+    "points": [
+      {
+        "title": "波を白いレンガに",
+        "text": "海に月が昇る絵では、波が直方体の白いレンガに切り分けられ、丸い月は後ろに差した薄い円盤になっています。うねる波の峰と、きちんとそろった角が並ぶことで、大海が四角い枠に閉じ込められたように見えます。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "小さな文字は動きを語る",
+        "text": "スポーツカーの絵では、右下の小さな文字と白い模型の車が、ちょうど反対のことを言っています。タイヤまで白くなった車は、四角い台に載せられて動けません。それなのに小さな文字は「A STUDY IN MOTION」（動きの研究）。静かに止まっているほど、滑稽に見えます。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "まず色と質感を取り除き、面を組み合わせて形を組み直します。建築では「ボリュームスタディ」と呼びます。白い模型を画面の中で小さくし、周りに広い薄色の余白を残します。コーヒーポットを撮った写真にも応用でき、同じように純白の彫刻に仕上がります。",
+    "trick_prompt": "建築のボリュームスタディ、主役を小さな純白のつや消し模型に簡略化し、面で形をまとめ、色と質感を取り除き、広い薄いグレーの余白に置き、ごく小さな英語の注記を添える。",
+    "when": "写真に高低差があるときに使います。海辺の町、灯台、クラシックカー、または丘の斜面にいる人に向いています。",
+    "tagline": "写真の主役を、小さな白いコンセプトモデルにまとめ、広大な余白に浮かべます。",
     "look": "写真でいちばん記憶に残る主役を、小さな白い模型にまとめます。ボリュームを切る、重ねる、張り出す、へこませることで形を組み直し、写実的な表面はつくらず、人や環境は必要なスケールの手がかりだけを残します。模型は画面のごく一部で、まわりは真っ黒、濃い炭灰、またはほぼ白の大きな余白。柔らかな光が切断面と陰影を見せます。色は白、生成り、薄い灰、黒だけで、写真の色を残すとしてもごく小さく一か所です。余白には作品集の注記のような小さく細い文字が少しだけ入ります。",
-    "traits": ["白模型のボリューム", "大きな余白", "近単色", "彫刻的な量感", "控えめな注記"],
+    "traits": ["白いボリューム模型", "広大なネガティブスペース", "ほぼ単色", "彫刻のような立体感", "最小限の注記"],
     "good": [
       "輪郭と量感がはっきりした主役：建物、橋、椅子、立っている人",
       "構造の流れが強い場面：階段、尾根、桟橋、アーケード",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "준단색 조각적 형태 연구",
-    "tagline": "사진의 주인공을 넓은 빈 공간에 놓인 작은 흰색 개념 모형으로 바꿉니다.",
+    "name": "순백 소형 조형물 · 건축 매스 스터디 · 미술관 패널",
+    "old_name": "준단색 조각적 형태 연구",
+    "open": "건축학과에서 흰 판을 잘라 만든 작은 모형 같아요. 원본 사진이 아무리 분주해도 여기서는 모두 담백한 흰 덩어리로 바뀌어 연회색 바탕에 놓여요.",
+    "points": [
+      {
+        "title": "파도를 흰 벽돌로 자르기",
+        "text": "바다 위로 달이 떠오르는 그림이에요. 파도는 네모반듯한 흰 벽돌이 되고, 둥근 달은 뒤에 꽂힌 얇은 판이 돼요. 일렁이는 물마루와 가지런한 모서리가 한데 모여, 바다가 네모난 틀 안에 갇힌 듯 보여요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "작은 글씨는 움직인다고 해요",
+        "text": "오른쪽 아래 작은 글씨와 흰 모형 스포츠카가 딱 반대로 말해요. 자동차는 타이어까지 하얗게 바뀌어 네모난 받침 위에서 꼼짝 못 해요. 작은 글씨에는 'A STUDY IN MOTION'(움직임 연구)이라고 적혀 있어, 가만히 있을수록 우스워져요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "먼저 색과 질감을 걷어내고, 잘린 면으로 주된 형태를 다시 구성해요. 건축에서는 이를 '매스 스터디'라고 해요. 흰 모형을 작게 줄이고 주변에는 넓은 연회색 여백을 남겨요. 커피포트를 찍은 사진에도 써 볼 수 있어요. 똑같이 순백의 조형물로 바뀌어요.",
+    "trick_prompt": "건축 매스 스터디, 주된 형태를 작고 순백의 무광 모형으로 단순화, 잘린 면으로 형태를 요약하고 색과 질감 제거, 넓은 연회색 네거티브 스페이스에 배치, 아주 작은 영문 주석",
+    "when": "사진에 높낮이가 있을 때 써 보세요. 해안 마을, 등대, 오래된 자동차, 언덕 위의 사람 같은 장면에 잘 맞아요.",
+    "tagline": "사진의 주된 형태를 넓은 빈 공간에 떠 있는 작은 흰색 콘셉트 모형으로 표현해요.",
     "look": "사진에서 가장 기억에 남는 주인공을 작은 흰색 모형으로 압축합니다. 덩어리를 자르고, 쌓고, 내밀고, 파내어 형태를 다시 짜며, 사실적인 표면은 만들지 않고 사람과 환경은 필요한 크기 단서만 남깁니다. 모형은 화면의 작은 부분만 차지하고, 주변은 새까만 검정이나 짙은 숯회색, 혹은 거의 흰색의 넓은 여백입니다. 부드러운 빛이 절단면과 그림자를 드러냅니다. 색은 흰색, 미색, 연회색, 검정뿐이며 사진의 색은 남기더라도 아주 작게 한 곳만 씁니다. 여백에는 포트폴리오 주석 같은 작고 가는 글자가 조금 들어갑니다.",
-    "traits": ["흰색 매스 모형", "넓은 여백", "준단색", "조각적 볼륨", "절제된 주석"],
+    "traits": ["흰색 모형 매스", "넓은 네거티브 스페이스", "거의 단색", "조각 같은 입체감", "미니멀한 주석"],
     "good": [
       "윤곽과 볼륨이 뚜렷한 주인공: 건물, 다리, 의자, 서 있는 사람",
       "구조의 흐름이 강한 장면: 계단, 산등성이, 부두, 아케이드",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "دراسة شكل نحتية شبه أحادية اللون",
-    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى نموذج مفاهيمي أبيض صغير في مساحة فارغة واسعة.",
+    "name": "منحوتة بيضاء صغيرة · دراسة الكتل المعمارية · لوحة عرض متحفية",
+    "old_name": "دراسة شكل نحتية شبه أحادية اللون",
+    "open": "كأنه مجسّم صغير قطّعته يدٌ في قسم العمارة من لوح أبيض. مهما ازدحمت الصورة الأصلية، تتلاشى تفاصيلها هنا إلى كتل بيضاء بسيطة فوق أرضية رمادية فاتحة.",
+    "points": [
+      {
+        "title": "تقطيع الموج إلى كتلة بيضاء",
+        "text": "في صورة القمر الصاعد فوق البحر، يتحول الموج إلى كتلة بيضاء واحدة تشبه لبنة مربعة، ويغدو القمر قرصاً رقيقاً مغروساً خلفها. تتجاور تموجات قمم الأمواج مع الزوايا المنتظمة، فيُحاصر البحر داخل إطار.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "كلمات صغيرة تصرّ على الحركة",
+        "text": "في صورة السيارة الرياضية، تناقض الكلمات الصغيرة أسفل اليمين نموذج السيارة الأبيض؛ حتى الإطارات صارت بيضاء، والسيارة موضوعة على قاعدة مربعة ولا تستطيع التحرك. لكن العبارة تقول «A STUDY IN MOTION» (دراسة في الحركة)، وكلما بدت السيارة أكثر سكوناً، بدت أكثر إضحاكاً.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "تُجرَّد الصورة أولاً من اللون والملمس، ثم يُعاد بناء الشكل الأساسي بأوجه هندسية؛ وفي العمارة يُسمّى هذا «دراسة الكتل». بعد ذلك يُصغَّر النموذج الأبيض وتُترك حوله مساحة واسعة بلون فاتح. تنفع الفكرة أيضاً عند تصوير إبريق قهوة، ليتحول هو أيضاً إلى منحوتة بيضاء.",
+    "trick_prompt": "دراسة الكتل المعمارية، تبسيط العنصر الرئيسي إلى نموذج أبيض صغير بلمسة مطفية، تلخيص الشكل بالأوجه المقطوعة، إزالة اللون والملمس، وضعه وسط مساحة رمادية فاتحة واسعة، مع ملاحظة إنجليزية صغيرة جداً.",
+    "when": "تُستخدم عندما تتدرج الصورة بين مستويات مرتفعة ومنخفضة: بلدة ساحلية، أو منارة، أو سيارة كلاسيكية، أو شخص على منحدر.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى نموذج مفاهيمي أبيض صغير يطفو وسط مساحة شاسعة من الفراغ.",
     "look": "يُختزل أبرز ما في الصورة إلى نموذج دراسي أبيض صغير: يُعاد بناء شكله من كتل تُقطع وتتراكب وتبرز وتنخفض، دون أسطح واقعية، ولا يبقى من الأشخاص والمحيط إلا ما يدل على المقياس. يشغل النموذج جزءاً صغيراً من الإطار، وتحيط به مساحات واسعة من الأسود الخالص أو الفحمي الداكن أو الأبيض تقريباً، ويُظهر ضوء ناعم أوجهه وظلاله. تقتصر الألوان على درجات الأبيض والكريمي والرمادي الفاتح والأسود، مع لمسة صغيرة واحدة على الأكثر من ألوان الصورة. وتظهر في الفراغ كلمات قليلة صغيرة رفيعة كأنها ملاحظات هادئة في ملف أعمال.",
-    "traits": ["نموذج كتلي أبيض", "فراغ واسع", "شبه أحادي اللون", "حجم نحتي", "ملاحظات مقتضبة"],
+    "traits": ["مجسّم كتلي أبيض", "مساحة سلبية شاسعة", "شبه أحادي اللون", "طابع نحتي", "ملاحظات مقتضبة"],
     "good": [
       "عناصر واضحة الحدود والكتلة: مبنى، جسر، كرسي، شخص واقف",
       "مشاهد ذات خطوط إنشائية قوية: درج، خط تلال، رصيف بحري، رواق مقوّس",
